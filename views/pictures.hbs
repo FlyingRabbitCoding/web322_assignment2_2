@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Disney Character</title>
+  <link rel="stylesheet" href="pictures.css">
+</head>
+
+<body>
+  <div class="container">
+    <h1>Disney characters</h1>
+    <form method="post">
+      <div class="radio-button">
+        {{#each images}}
+        <label>
+          <input type="radio" , name="option" value="{{file}}">
+          {{label}}
+        </label>
+        {{/each}}
+      </div>
+      <button type="submit">submit</button>
+    </form>
+
+    <div class="box">
+      <img src="{{displayImage}}" alt="Click Image">
+    </div>
+  </div>
+
+</body>
+</html>
+
