@@ -134,7 +134,8 @@ app.get("/pictures", checkL, (req, res) => {
 
 app.post("/pictures", checkL, (req, res) => {
 
-    const choice = req.body.option ||"goofy.jpg";
+    console.log("Selected image:", req.body.option);
+    const choice = (req.body && req.body.option) ? req.body.option : "goofy.jpg";
     res.render("pictures", {
         data: { username: req.MySession.user },
         images: images,
